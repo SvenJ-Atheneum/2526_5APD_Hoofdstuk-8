@@ -1,0 +1,15 @@
+<Solution>
+  <Project Path="1. Vraag Array/1. Vraag Array.csproj" />
+  <Project Path="10 . Matrix Multiplier/10 . Matrix Multiplier.csproj" />
+  <Project Path="11. Robot Simulator (PRO)/11. Robot Simulator (PRO).csproj" />
+  <Project Path="12. Galgje (PRO)/12. Galgje (PRO).csproj" />
+  <Project Path="13. Grote Som (PRO)/13. Grote Som (PRO).csproj" />
+  <Project Path="2. Leveringsbedrijd/2. Leveringsbedrijd.csproj" />
+  <Project Path="3. Bob/3. Bob.csproj" />
+  <Project Path="4. Array Zoeker/4. Array Zoeker.csproj" />
+  <Project Path="5. Hamming Distance/5. Hamming Distance.csproj" />
+  <Project Path="6. Array Viewer/6. Array Viewer.csproj" />
+  <Project Path="7. Parkeergarage/7. Parkeergarage.csproj" />
+  <Project Path="8. Caesar-encryptie/8. Caesar-encryptie.csproj" />
+  <Project Path="9. Determinant/9. Determinant.csproj" />
+</Solution>
